@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>User Profile</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Adding Bootstrap Icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body class="bg-gray-100 text-gray-800 font-sans">
+    <div class="max-w-screen-xl mx-auto p-4 md:p-8">
+      <!-- Profile Section -->
+      <div class="bg-white rounded-xl shadow-md p-6 mb-6">
+        <div class="flex items-center flex-col md:flex-row md:items-start">
+          <img
+            src="assets/img/profile.png"
+            alt="Profile"
+            class="w-20 h-20 rounded-full object-cover border border-gray-300"
+          />
+
+          <div class="md:ml-6 text-center md:text-left mt-4 md:mt-0">
+            <h2 class="text-xl font-semibold">Sophia Chen</h2>
+            <p class="text-sm text-gray-500 mt-1">
+              Curator of vintage luxury and modern design. Passion for unique
+              pieces.
+            </p>
+
+            <div
+              class="flex justify-center md:justify-start gap-6 text-gray-600 mt-3 text-sm"
+            >
+              <span>0.0125K Followers</span>
+              <span>840 Following</span>
+              <span>21 Items Sold</span>
+            </div>
+
+            <div class="flex justify-center md:justify-start gap-3 mt-4">
+              <button
+                class="bg-gray-200 hover:bg-gray-300 px-4 py-2 rounded-lg text-sm"
+              >
+                <i class="bi bi-pencil"></i> Edit Profile
+              </button>
+              <button
+                class="bg-black text-white hover:bg-gray-800 px-4 py-2 rounded-lg text-sm"
+              >
+                <i class="bi bi-share"></i> Share Profile
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Products for Sale Section -->
+      <div class="bg-white rounded-xl shadow-md p-6 mb-6">
+        <h3 class="text-lg font-semibold mb-4">Products for Sale (6)</h3>
+
+        <!-- Products Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+          <!-- Product 1 -->
+          <div class="border rounded-lg overflow-hidden shadow-sm">
+            <img
+              src="https://sevin-qazvin.ir/wp-content/uploads/2025/09/IMG_1311.jpeg"
+              alt="watch"
+              class="w-full object-cover"
+            />
+            <div class="flex justify-between m-4">
+              <span class="font-semibold">$1,250</span>
+              <div class="flex items-center text-sm text-gray-600">
+                <i class="bi bi-heart-fill mr-1"></i> 245
+              </div>
+            </div>
+            <div class="p-4">
+              <h4 class="font-medium">Vintage Swiss Watch</h4>
+              <p class="text-sm text-gray-500 mt-1">Los Angeles</p>
+
+              <button
+                class="w-full mt-3 bg-black text-white py-2 rounded-lg text-sm hover:bg-gray-800"
+              >
+                <i class="bi bi-eye"></i> View Product
+              </button>
+            </div>
+          </div>
+
+          <!-- Product 2 -->
+          <div class="border rounded-lg overflow-hidden shadow-sm">
+            <img
+              src="https://sevin-qazvin.ir/wp-content/uploads/2025/09/IMG_0489.jpeg"
+              alt="bag"
+              class="w-full object-cover"
+            />
+            <div class="flex justify-between m-4">
+              <span class="font-semibold">$899</span>
+              <div class="flex items-center text-sm text-gray-600">
+                <i class="bi bi-heart-fill mr-1"></i> 132
+              </div>
+            </div>
+            <div class="p-4">
+              <h4 class="font-medium">Leather Handbag</h4>
+              <p class="text-sm text-gray-500 mt-1">Paris</p>
+
+              <button
+                class="w-full mt-3 bg-black text-white py-2 rounded-lg text-sm hover:bg-gray-800"
+              >
+                <i class="bi bi-eye"></i> View Product
+              </button>
+            </div>
+          </div>
+
+          <!-- Product 3 -->
+          <div class="border rounded-lg overflow-hidden shadow-sm">
+            <img
+              src="https://sevin-qazvin.ir/wp-content/uploads/2025/10/IMG_1609.jpeg"
+              alt="bracelet"
+              class="w-full object-cover"
+            />
+            <div class="flex justify-between m-4">
+              <span class="font-semibold">$2,100</span>
+              <div class="flex items-center text-sm text-gray-600">
+                <i class="bi bi-heart-fill mr-1"></i> 310
+              </div>
+            </div>
+            <div class="p-4">
+              <h4 class="font-medium">Diamond Tennis Bracelet</h4>
+              <p class="text-sm text-gray-500 mt-1">New York</p>
+
+              <button
+                class="w-full mt-3 bg-black text-white py-2 rounded-lg text-sm hover:bg-gray-800"
+              >
+                <i class="bi bi-eye"></i> View Product
+              </button>
+            </div>
+          </div>
+
+          <!-- Product 4 -->
+          <div class="border rounded-lg overflow-hidden shadow-sm">
+            <img
+              src="https://sevin-qazvin.ir/wp-content/uploads/2025/10/IMG_0406-scaled.jpeg"
+              alt="watch"
+              class="w-full object-cover"
+            />
+            <div class="flex justify-between m-4">
+              <span class="font-semibold">$1,200</span>
+              <div class="flex items-center text-sm text-gray-600">
+                <i class="bi bi-heart-fill mr-1"></i> 150
+              </div>
+            </div>
+            <div class="p-4">
+              <h4 class="font-medium">Luxury Watch</h4>
+              <p class="text-sm text-gray-500 mt-1">London</p>
+
+              <button
+                class="w-full mt-3 bg-black text-white py-2 rounded-lg text-sm hover:bg-gray-800"
+              >
+                <i class="bi bi-eye"></i> View Product
+              </button>
+            </div>
+          </div>
+
+          <!-- Product 5 -->
+          <div class="border rounded-lg overflow-hidden shadow-sm">
+            <img
+              src="https://sevin-qazvin.ir/wp-content/uploads/2024/10/IMG_1148-1.jpeg"
+              alt="handbag"
+              class="w-full object-cover"
+            />
+            <div class="flex justify-between m-4">
+              <span class="font-semibold">$899</span>
+              <div class="flex items-center text-sm text-gray-600">
+                <i class="bi bi-heart-fill mr-1"></i> 100
+              </div>
+            </div>
+            <div class="p-4">
+              <h4 class="font-medium">Stylish Handbag</h4>
+              <p class="text-sm text-gray-500 mt-1">Milan</p>
+
+              <button
+                class="w-full mt-3 bg-black text-white py-2 rounded-lg text-sm hover:bg-gray-800"
+              >
+                <i class="bi bi-eye"></i> View Product
+              </button>
+            </div>
+          </div>
+
+          <!-- Product 6 -->
+          <div class="border rounded-lg overflow-hidden shadow-sm">
+            <img
+              src="https://sevin-qazvin.ir/wp-content/uploads/2025/09/IMG_1300.jpeg"
+              alt="bracelet"
+              class="w-full object-cover"
+            />
+            <div class="flex justify-between m-4">
+              <span class="font-semibold">$2,200</span>
+              <div class="flex items-center text-sm text-gray-600">
+                <i class="bi bi-heart-fill mr-1"></i> 180
+              </div>
+            </div>
+            <div class="p-4">
+              <h4 class="font-medium">Gold Bracelet</h4>
+              <p class="text-sm text-gray-500 mt-1">Dubai</p>
+
+              <button
+                class="w-full mt-3 bg-black text-white py-2 rounded-lg text-sm hover:bg-gray-800"
+              >
+                <i class="bi bi-eye"></i> View Product
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Purchased Items Section -->
+      <div class="bg-white rounded-xl shadow-md p-6">
+        <h3 class="text-lg font-semibold mb-3">Purchased Items (2)</h3>
+        <ul class="list-disc pl-6 text-gray-600 space-y-2">
+          <li>Gucci Handbag</li>
+          <li>Gold Rolex Watch</li>
+        </ul>
+      </div>
+
+      <!-- Bottom Navigation Bar (Mobile Only) -->
+      <div
+        class="fixed bottom-0 left-0 right-0 bg-white border-t shadow-inner flex justify-around py-2 md:hidden"
+      >
+        <button class="text-sm text-gray-600">
+          <i class="bi bi-house-door"></i> Home
+        </button>
+        <button class="text-sm text-gray-600">
+          <i class="bi bi-shop"></i> Marketplace
+        </button>
+        <button class="text-sm text-gray-600">
+          <i class="bi bi-plus-circle"></i> Post
+        </button>
+        <button class="text-sm text-gray-600">
+          <i class="bi bi-activity"></i> Activity
+        </button>
+        <button class="text-sm text-black font-semibold">
+          <i class="bi bi-person-circle"></i> Profile
+        </button>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>پروفایل کاربر</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+
+<body class="bg-gray-100 text-gray-800 font-sans">
+  <div class="max-w-3xl mx-auto p-4 md:p-8">
+    
+    <!-- بخش پروفایل -->
+    <div class="bg-white rounded-xl shadow-md p-6 mb-6">
+      <div class="flex items-center flex-col md:flex-row md:items-start">
+        <img src="https://via.placeholder.com/100" alt="Profile" class="w-20 h-20 rounded-full object-cover border border-gray-300">
+        
+        <div class="md:ml-6 text-center md:text-right mt-4 md:mt-0">
+          <h2 class="text-xl font-semibold">Sophia Chen</h2>
+          <p class="text-sm text-gray-500 mt-1">
+            طراح و کیوریتور آثار لوکس قدیمی و مدرن. عاشق قطعات خاص و منحصربه‌فرد.
+          </p>
+
+          <div class="flex justify-center md:justify-start gap-6 text-gray-600 mt-3 text-sm">
+            <span>۰.۰۱۲۵K دنبال‌کننده</span>
+            <span>۸۴۰ دنبال‌شونده</span>
+            <span>۲۱ فروش</span>
+          </div>
+
+          <div class="flex justify-center md:justify-start gap-3 mt-4">
+            <button class="bg-gray-200 hover:bg-gray-300 px-4 py-2 rounded-lg text-sm">
+              <i class="bi bi-pencil"></i> ویرایش پروفایل
+            </button>
+            <button class="bg-black text-white hover:bg-gray-800 px-4 py-2 rounded-lg text-sm">
+              <i class="bi bi-share"></i> اشتراک‌گذاری پروفایل
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- بخش محصولات برای فروش -->
+    <div class="bg-white rounded-xl shadow-md p-6 mb-6">
+      <h3 class="text-lg font-semibold mb-4">محصولات برای فروش (۳)</h3>
+
+      <!-- آیتم محصول -->
+      <div class="space-y-6">
+        <!-- محصول ۱ -->
+        <div class="border rounded-lg overflow-hidden shadow-sm">
+          <img src="https://via.placeholder.com/600x400" alt="watch" class="w-full object-cover">
+          <div class="p-4">
+            <div class="flex justify-between items-center">
+              <h4 class="font-medium">ساعت سوئیسی کلاسیک</h4>
+              <span class="font-semibold">$1,250</span>
+            </div>
+            <p class="text-sm text-gray-500 mt-1">لس آنجلس</p>
+            <button class="w-full mt-3 bg-black text-white py-2 rounded-lg text-sm hover:bg-gray-800">
+              <i class="bi bi-eye"></i> مشاهده محصول
+            </button>
+          </div>
+        </div>
+
+        <!-- محصول ۲ -->
+        <div class="border rounded-lg overflow-hidden shadow-sm">
+          <img src="https://via.placeholder.com/600x400" alt="bag" class="w-full object-cover">
+          <div class="p-4">
+            <div class="flex justify-between items-center">
+              <h4 class="font-medium">کیف چرمی طراح</h4>
+              <span class="font-semibold">$899</span>
+            </div>
+            <p class="text-sm text-gray-500 mt-1">پاریس</p>
+            <button class="w-full mt-3 bg-black text-white py-2 rounded-lg text-sm hover:bg-gray-800">
+              <i class="bi bi-eye"></i> مشاهده محصول
+            </button>
+          </div>
+        </div>
+
+        <!-- محصول ۳ -->
+        <div class="border rounded-lg overflow-hidden shadow-sm">
+          <img src="https://via.placeholder.com/600x400" alt="bracelet" class="w-full object-cover">
+          <div class="p-4">
+            <div class="flex justify-between items-center">
+              <h4 class="font-medium">دستبند الماس</h4>
+              <span class="font-semibold">$2,100</span>
+            </div>
+            <p class="text-sm text-gray-500 mt-1">نیویورک</p>
+            <button class="w-full mt-3 bg-black text-white py-2 rounded-lg text-sm hover:bg-gray-800">
+              <i class="bi bi-eye"></i> مشاهده محصول
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- بخش محصولات خریداری شده -->
+    <div class="bg-white rounded-xl shadow-md p-6">
+      <h3 class="text-lg font-semibold mb-3">محصولات خریداری شده (۲)</h3>
+      <ul class="list-disc pr-6 text-gray-600 space-y-2">
+        <li>کیف دستی برند گوچی</li>
+        <li>ساعت رولکس طلایی</li>
+      </ul>
+    </div>
+
+    <!-- نوار پایین (ناوبری) -->
+    <div class="fixed bottom-0 left-0 right-0 bg-white border-t shadow-inner flex justify-around py-2 md:hidden">
+      <button class="text-sm text-gray-600">
+        <i class="bi bi-house-door"></i> خانه
+      </button>
+      <button class="text-sm text-gray-600">
+        <i class="bi bi-shop"></i> فروشگاه
+      </button>
+      <button class="text-sm text-gray-600">
+        <i class="bi bi-plus-circle"></i> پست
+      </button>
+      <button class="text-sm text-gray-600">
+        <i class="bi bi-activity"></i> فعالیت
+      </button>
+      <button class="text-sm text-black font-semibold">
+        <i class="bi bi-person-circle"></i> پروفایل
+      </button>
+    </div>
+
+  </div>
+</body>
+</html>
